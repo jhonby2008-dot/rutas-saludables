@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monitoreo | Ruta Bienestar Picachito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="monitor-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Volver a la pagina principal">
+      <span class="brand-mark">RP</span>
+      <span>Monitoreo Picachito</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navegacion de monitoreo">
+      <a href="index.html">Pagina principal</a>
+      <button class="text-button" type="button" id="refresh-button">Actualizar</button>
+      <button class="text-button danger" type="button" id="reset-button">Borrar datos</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section dashboard-hero">
+      <div>
+        <p class="eyebrow">Panel interno</p>
+        <h1>Monitoreo de uso y participacion</h1>
+        <p>
+          Aqui se visualizan entradas, salidas, rutas consultadas, respuestas de
+          encuestas, sugerencias y solicitudes de servicio al cliente.
+        </p>
+      </div>
+    </section>
+
+    <section class="section metrics-grid" aria-label="Resumen de metricas">
+      <article class="metric-card">
+        <span>Entradas</span>
+        <strong id="entries-count">0</strong>
+      </article>
+      <article class="metric-card">
+        <span>Salidas</span>
+        <strong id="exits-count">0</strong>
+      </article>
+      <article class="metric-card">
+        <span>Activos</span>
+        <strong id="active-count">0</strong>
+      </article>
+      <article class="metric-card">
+        <span>Rutas abiertas</span>
+        <strong id="routes-count">0</strong>
+      </article>
+    </section>
+
+    <section class="section monitor-grid">
+      <article class="monitor-card">
+        <div class="monitor-card-head">
+          <h2>Encuestas</h2>
+          <span id="survey-average">Promedio: 0</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Fecha</th>
+                <th>Perfil</th>
+                <th>Claridad</th>
+                <th>Utilidad</th>
+                <th>Comentario</th>
+              </tr>
+            </thead>
+            <tbody id="surveys-table"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="monitor-card">
+        <div class="monitor-card-head">
+          <h2>Rutas consultadas</h2>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Fecha</th>
+                <th>Lugar</th>
+                <th>Origen</th>
+                <th>Modo</th>
+              </tr>
+            </thead>
+            <tbody id="routes-table"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="monitor-card">
+        <div class="monitor-card-head">
+          <h2>Sugerencias</h2>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Fecha</th>
+                <th>Nombre</th>
+                <th>Categoria</th>
+                <th>Mensaje</th>
+              </tr>
+            </thead>
+            <tbody id="suggestions-table"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="monitor-card">
+        <div class="monitor-card-head">
+          <h2>Servicio al cliente</h2>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Fecha</th>
+                <th>Contacto</th>
+                <th>Tipo</th>
+                <th>Mensaje</th>
+              </tr>
+            </thead>
+            <tbody id="support-table"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="storage.js"></script>
+  <script src="monitor.js"></script>
+</body>
+</html>

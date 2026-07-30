@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Mapa ilustrado de una ruta de bienestar por Picachito</title>
+  <desc id="desc">Paisaje urbano con montañas, sendero, puntos de ruta, parque y zona comunitaria.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#b8dcf0"/>
+      <stop offset="1" stop-color="#eef8f3"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#76b774"/>
+      <stop offset="1" stop-color="#2f7d5a"/>
+    </linearGradient>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#223029" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="820" fill="url(#sky)"/>
+  <circle cx="968" cy="130" r="72" fill="#f5c85d" opacity=".92"/>
+  <path d="M0 385 C150 250 305 300 450 210 C650 88 780 240 925 155 C1058 78 1130 160 1200 112 V820 H0Z" fill="#d7ead6"/>
+  <path d="M0 456 C150 322 290 375 468 270 C642 168 776 310 937 228 C1052 169 1130 246 1200 205 V820 H0Z" fill="url(#hill)"/>
+  <path d="M0 610 C190 520 330 585 493 486 C662 383 846 533 1010 435 C1102 380 1160 418 1200 392 V820 H0Z" fill="#1e5a44"/>
+  <path d="M70 780 C190 672 306 676 408 604 C518 526 626 510 746 575 C861 638 949 642 1095 548" fill="none" stroke="#f8f1d7" stroke-width="38" stroke-linecap="round"/>
+  <path d="M70 780 C190 672 306 676 408 604 C518 526 626 510 746 575 C861 638 949 642 1095 548" fill="none" stroke="#ec765b" stroke-width="8" stroke-linecap="round" stroke-dasharray="18 22"/>
+  <g opacity=".7">
+    <rect x="672" y="330" width="38" height="92" fill="#f9f5e8"/>
+    <rect x="720" y="292" width="52" height="130" fill="#dcefe4"/>
+    <rect x="786" y="346" width="32" height="76" fill="#f9f5e8"/>
+    <rect x="832" y="310" width="44" height="112" fill="#c6e0e8"/>
+    <rect x="892" y="352" width="38" height="70" fill="#f9f5e8"/>
+  </g>
+  <g filter="url(#soft)">
+    <rect x="135" y="565" width="126" height="74" rx="8" fill="#ffffff"/>
+    <rect x="153" y="586" width="90" height="10" rx="5" fill="#2f7d5a"/>
+    <rect x="153" y="608" width="64" height="10" rx="5" fill="#ec765b"/>
+    <path d="M526 463 H672 L704 535 H494Z" fill="#ffffff"/>
+    <path d="M553 487 H677" stroke="#2f7d5a" stroke-width="12" stroke-linecap="round"/>
+    <path d="M566 516 H640" stroke="#ec765b" stroke-width="12" stroke-linecap="round"/>
+    <path d="M900 548 C938 500 1002 500 1040 548 V636 H900Z" fill="#ffffff"/>
+    <path d="M930 594 H1010" stroke="#2f7d5a" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <g>
+    <circle cx="240" cy="541" r="28" fill="#ec765b" stroke="#ffffff" stroke-width="8"/>
+    <circle cx="624" cy="369" r="28" fill="#ec765b" stroke="#ffffff" stroke-width="8"/>
+    <circle cx="912" cy="558" r="28" fill="#ec765b" stroke="#ffffff" stroke-width="8"/>
+  </g>
+  <g fill="#17211c" opacity=".78">
+    <circle cx="355" cy="660" r="13"/>
+    <path d="M342 707 C346 674 365 674 370 707Z"/>
+    <circle cx="405" cy="628" r="12"/>
+    <path d="M388 676 C395 648 416 650 420 677Z"/>
+    <circle cx="770" cy="626" r="13"/>
+    <path d="M758 674 C762 644 782 644 787 674Z"/>
+  </g>
+  <g fill="none" stroke="#17211c" stroke-linecap="round" opacity=".75">
+    <path d="M342 690 L315 718"/>
+    <path d="M370 690 L397 720"/>
+    <path d="M388 661 L354 650"/>
+    <path d="M420 661 L450 646"/>
+    <path d="M758 656 L728 682"/>
+    <path d="M787 656 L816 685"/>
+  </g>
+  <rect x="72" y="74" width="352" height="156" rx="8" fill="#ffffff" opacity=".92"/>
+  <rect x="104" y="110" width="216" height="18" rx="9" fill="#2f7d5a"/>
+  <rect x="104" y="148" width="282" height="14" rx="7" fill="#91b3aa"/>
+  <rect x="104" y="178" width="232" height="14" rx="7" fill="#91b3aa"/>
+</svg>

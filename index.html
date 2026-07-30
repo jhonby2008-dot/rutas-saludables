@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruta Bienestar Picachito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Inicio Ruta Bienestar Picachito">
+      <span class="brand-mark">RP</span>
+      <span>Ruta Bienestar Picachito</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navegacion principal">
+      <a href="#ruta">Rutas</a>
+      <a href="#encuesta">Encuesta</a>
+      <a href="#contacto">Contacto</a>
+      <a href="monitor.html">Monitoreo</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">Plataforma funcional de bienestar</p>
+        <h1>Encuentra rutas saludables en Picachito</h1>
+        <p>
+          Consulta puntos de interes, abre rutas en Google Maps, responde encuestas y
+          deja sugerencias para mejorar la propuesta digital del barrio.
+        </p>
+        <div class="hero-actions" aria-label="Acciones principales">
+          <a class="button primary" href="#ruta">Generar ruta</a>
+          <a class="button secondary" href="monitor.html">Ver monitoreo</a>
+        </div>
+      </div>
+
+      <figure class="hero-visual" aria-label="Ilustracion de ruta digital por Picachito">
+        <img src="assets/ruta-picachito.svg" alt="Mapa ilustrado de una ruta de bienestar por Picachito">
+      </figure>
+    </section>
+
+    <section class="section intro-band" aria-labelledby="referente-title">
+      <div>
+        <p class="eyebrow">Referente analizado</p>
+        <h2 id="referente-title">Inspirada en Colombia Wellness Week</h2>
+      </div>
+      <p>
+        La idea toma como referencia la organizacion de actividades saludables,
+        inscripciones digitales, difusion por redes y experiencias de bienestar. En
+        Picachito, la plataforma busca ordenar informacion que hoy esta dispersa.
+      </p>
+    </section>
+
+    <section class="section route-section" id="ruta" aria-labelledby="ruta-title">
+      <div class="section-heading">
+        <p class="eyebrow">Conexion con Google Maps</p>
+        <h2 id="ruta-title">Generador de rutas</h2>
+        <p>
+          Selecciona un punto de bienestar, escribe tu punto de salida o usa tu ubicacion
+          actual. La ruta se abre directamente en Google Maps.
+        </p>
+      </div>
+
+      <div class="route-layout">
+        <div class="route-map" aria-label="Puntos de interes de Picachito">
+          <button class="map-pin active" style="--x: 20%; --y: 66%;" data-place="cerro" aria-label="Ver Cerro El Picacho">1</button>
+          <button class="map-pin" style="--x: 52%; --y: 45%;" data-place="palo" aria-label="Ver Parque El Palo">2</button>
+          <button class="map-pin" style="--x: 76%; --y: 68%;" data-place="comunidad" aria-label="Ver actividades comunitarias">3</button>
+          <img src="assets/ruta-picachito.svg" alt="">
+        </div>
+
+        <article class="place-panel" aria-live="polite">
+          <p class="eyebrow" id="place-kicker">Punto 1</p>
+          <h3 id="place-title">Cerro El Picacho</h3>
+          <p id="place-description">
+            Espacio natural ideal para caminatas, contemplacion del paisaje y
+            actividades de autocuidado relacionadas con zonas verdes.
+          </p>
+
+          <dl class="place-data">
+            <div>
+              <dt>Tipo</dt>
+              <dd id="place-type">Naturaleza y movimiento</dd>
+            </div>
+            <div>
+              <dt>Actividad</dt>
+              <dd id="place-activity">Caminata saludable</dd>
+            </div>
+            <div>
+              <dt>Busqueda</dt>
+              <dd id="place-query">Cerro El Picacho, Medellin, Colombia</dd>
+            </div>
+          </dl>
+
+          <form class="route-form" id="route-form">
+            <label for="origin">Punto de salida</label>
+            <div class="inline-controls">
+              <input id="origin" name="origin" type="text" placeholder="Ej: Colegio, estacion, barrio o direccion">
+              <button class="button secondary" type="button" id="location-button">Usar mi ubicacion</button>
+            </div>
+
+            <label for="travel-mode">Modo de viaje</label>
+            <select id="travel-mode" name="travel-mode">
+              <option value="walking">Caminando</option>
+              <option value="driving">En carro</option>
+              <option value="transit">Transporte publico</option>
+              <option value="bicycling">Bicicleta</option>
+            </select>
+
+            <div class="route-actions">
+              <button class="button primary" type="submit">Abrir ruta en Google Maps</button>
+              <button class="button secondary" type="button" id="open-place-button">Ver punto</button>
+              <button class="button secondary" type="button" id="complete-route-button">Ruta completa</button>
+            </div>
+            <p class="survey-result" id="route-result" role="status"></p>
+          </form>
+        </article>
+      </div>
+    </section>
+
+    <section class="section problem-grid" aria-labelledby="servicios-title">
+      <div class="section-heading">
+        <p class="eyebrow">Servicios de la plataforma</p>
+        <h2 id="servicios-title">Informacion organizada para decidir mejor</h2>
+        <p>
+          Estos modulos responden a la falta de informacion digital sobre espacios,
+          horarios, rutas y actividades del barrio.
+        </p>
+      </div>
+
+      <article class="info-card">
+        <span class="card-number">01</span>
+        <h3>Mapas y rutas</h3>
+        <p>Conecta al usuario con Google Maps para llegar a espacios naturales y culturales.</p>
+      </article>
+
+      <article class="info-card">
+        <span class="card-number">02</span>
+        <h3>Encuestas</h3>
+        <p>Recoge opiniones sobre claridad, facilidad de uso y pertinencia de la propuesta.</p>
+      </article>
+
+      <article class="info-card">
+        <span class="card-number">03</span>
+        <h3>Atencion</h3>
+        <p>Permite enviar sugerencias o solicitudes para mejorar el servicio comunitario.</p>
+      </article>
+    </section>
+
+    <section class="section validation" id="encuesta" aria-labelledby="encuesta-title">
+      <div>
+        <p class="eyebrow">Validacion</p>
+        <h2 id="encuesta-title">Encuesta de percepcion</h2>
+        <p>
+          Las respuestas se guardan y aparecen en la pagina de monitoreo para analizar
+          la opinion de estudiantes, habitantes y visitantes.
+        </p>
+      </div>
+
+      <form class="survey-card" id="survey-form">
+        <label for="profile">Perfil</label>
+        <select id="profile" name="profile" required>
+          <option>Estudiante de grado 11-1</option>
+          <option>Habitante de Picachito</option>
+          <option>Visitante</option>
+        </select>
+
+        <label for="clarity">Claridad de la informacion</label>
+        <select id="clarity" name="clarity" required>
+          <option value="5">5 - Muy clara</option>
+          <option value="4">4 - Clara</option>
+          <option value="3">3 - Aceptable</option>
+          <option value="2">2 - Confusa</option>
+          <option value="1">1 - Muy confusa</option>
+        </select>
+
+        <label for="usefulness">Utilidad de las rutas</label>
+        <select id="usefulness" name="usefulness" required>
+          <option value="5">5 - Muy util</option>
+          <option value="4">4 - Util</option>
+          <option value="3">3 - Aceptable</option>
+          <option value="2">2 - Poco util</option>
+          <option value="1">1 - Nada util</option>
+        </select>
+
+        <label for="comment">Comentario</label>
+        <textarea id="comment" name="comment" rows="4" placeholder="Escribe que informacion deberia incluir la plataforma"></textarea>
+
+        <button class="button primary" type="submit">Enviar encuesta</button>
+        <p class="survey-result" id="survey-result" role="status"></p>
+      </form>
+    </section>
+
+    <section class="section contact-section" id="contacto" aria-labelledby="contacto-title">
+      <div class="section-heading">
+        <p class="eyebrow">Participacion ciudadana</p>
+        <h2 id="contacto-title">Sugerencias y servicio al cliente</h2>
+        <p>
+          Los mensajes enviados aqui quedan registrados en el panel de monitoreo.
+        </p>
+      </div>
+
+      <div class="forms-grid">
+        <form class="survey-card" id="suggestion-form">
+          <h3>Sugerencias</h3>
+          <label for="suggestion-name">Nombre</label>
+          <input id="suggestion-name" name="name" type="text" placeholder="Tu nombre">
+
+          <label for="suggestion-type">Categoria</label>
+          <select id="suggestion-type" name="type">
+            <option>Nuevo lugar para agregar</option>
+            <option>Mejorar informacion</option>
+            <option>Actividad de bienestar</option>
+            <option>Otro</option>
+          </select>
+
+          <label for="suggestion-message">Mensaje</label>
+          <textarea id="suggestion-message" name="message" rows="4" required placeholder="Cuéntanos tu sugerencia"></textarea>
+
+          <button class="button primary" type="submit">Enviar sugerencia</button>
+          <p class="survey-result" id="suggestion-result" role="status"></p>
+        </form>
+
+        <form class="survey-card" id="support-form">
+          <h3>Servicio al cliente</h3>
+          <label for="support-contact">Contacto</label>
+          <input id="support-contact" name="contact" type="text" placeholder="Correo, telefono o nombre">
+
+          <label for="support-type">Tipo de solicitud</label>
+          <select id="support-type" name="type">
+            <option>No encuentro una ruta</option>
+            <option>Informacion incorrecta</option>
+            <option>Quiero registrar una actividad</option>
+            <option>Otro</option>
+          </select>
+
+          <label for="support-message">Mensaje</label>
+          <textarea id="support-message" name="message" rows="4" required placeholder="Describe tu solicitud"></textarea>
+
+          <button class="button primary" type="submit">Enviar solicitud</button>
+          <p class="survey-result" id="support-result" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Propuesta funcional basada en el analisis tecnico de Colombia Wellness Week y el contexto del barrio Picachito.</p>
+  </footer>
+
+  <script src="storage.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
